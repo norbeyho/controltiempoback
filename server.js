@@ -1,0 +1,11 @@
+import dotenv from "dotenv";
+import server from "./src/app.js";
+
+dotenv.config();
+console.log("Mongo URi",process.env.MONGODB_URI)
+
+const PORT = process.env.PORT || 5000;
+
+server.listen(PORT, "0.0.0.0", ()=> {
+    console.log(`Servidor iniciado en http://localhost:${PORT}`);
+});
